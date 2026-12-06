@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>George Suter | BSc IT Portfolio & Career Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="George Suter Home">
+        <span class="brand-monogram">GS</span>
+        <div class="brand-text">
+          <span class="brand-name">George Suter</span>
+          <span class="brand-sub">IT &amp; Software Engineering</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="btn btn-sm btn-primary">Get in Touch</a>
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle Light/Dark Mode">
+          ☀
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Minimalist Back Arrow Bar (Hidden on Home, Visible on all Sub-Pages) -->
+  <div class="back-bar" id="backBar" hidden>
+    <div class="container">
+      <a href="#home" class="back-link" aria-label="Return to Home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        <span>Return to Home</span>
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Home / Hero Page -->
+    <section class="hero page-section active" id="home">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            BSc Information Technology • Class of 2028
+          </div>
+          <h1>
+            Engineering Digital Solutions.
+            <span class="gradient-text">Building the Future.</span>
+          </h1>
+          <p class="hero-subtitle">
+            I'm <strong>George Suter</strong>, a Computing &amp; Informatics undergraduate passionate about software engineering, full-stack development, mobile app development, database architecture, and network infrastructure. I focus on building scalable digital solutions, designing efficient systems, and leveraging technology to solve real-world problems.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              GitHub Profile ↗
+            </a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-val">4+</span>
+              <span class="metric-label">DBMS Platforms</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">Full-Stack</span>
+              <span class="metric-label">Web, Mobile &amp; Desktop</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">2028</span>
+              <span class="metric-label">BSc IT Graduation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap">
+          <div class="profile-card spotlight-card">
+            <div class="avatar-ring">
+              <div class="avatar-placeholder" role="img" aria-label="George Suter Monogram Avatar">
+                <span>GS</span>
+              </div>
+            </div>
+            <h2>George Suter</h2>
+            <p class="role-tag">BSc IT Student • Software &amp; Systems Developer</p>
+            <p class="location-tag">School of Computing &amp; Informatics</p>
+            <div class="card-badges">
+              <span class="badge badge-blue">Web &amp; Mobile</span>
+              <span class="badge badge-gold">Databases</span>
+              <span class="badge badge-maroon">Networking</span>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-full">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Page -->
+    <section class="section page-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Career Profile</span>
+          <h2>Building Practical Solutions <span class="accent-highlight">Through Technology</span></h2>
+          <div class="header-underline"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              As a student in the <strong>School of Computing and Informatics</strong>, I focus on turning core computer science theory into working, well-structured systems. My coursework and independent builds bridge web and Android application development, relational database architecture, and network administration.
+            </p>
+            <p style="margin-top: 1.15rem;">
+              Whether building role-based institutional platforms like <strong>CBC HUB</strong> and <strong>MasenoStay</strong>, developing real-time collaborative Android apps like <strong>STUDYROOM</strong> with Firebase, or configuring VLANs and OSPF routing in Cisco Packet Tracer, I prioritize clean architecture, security, and maintainability.
+            </p>
+          </div>
+          <div class="about-highlights">
+            <div class="highlight-box spotlight-card">
+              <span class="box-kicker">WEB, MOBILE &amp; DESKTOP</span>
+              <h3>Application Engineering</h3>
+              <p>Full-stack web apps with HTML5, CSS3, JavaScript, and PHP/MySQL, Android apps in Java/XML &amp; Firebase, and VB desktop utilities.</p>
+            </div>
+            <div class="highlight-box spotlight-card">
+              <span class="box-kicker">RELATIONAL ARCHITECTURE</span>
+              <h3>Enterprise Data &amp; Systems</h3>
+              <p>Schema normalization, query tuning, and administration across MySQL, PostgreSQL, Oracle, SQL Server, and Cloud Firestore.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Page -->
+    <section class="section page-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Technical Stack</span>
+          <h2>Technical Skills &amp; <span class="accent-highlight">Core Expertise</span></h2>
+          <p class="section-desc">Core competencies across full-stack web &amp; mobile development, enterprise relational databases, and network infrastructure.</p>
+          <div class="header-underline"></div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card accent-blue spotlight-card">
+            <div class="skill-icon">{ }</div>
+            <h3>Web, Mobile &amp; App Dev</h3>
+            <p>Building responsive web interfaces, Android apps, and modular backend workflows.</p>
+            <ul class="tag-list">
+              <li>HTML5 &amp; CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>PHP / PDO</li>
+              <li>Android (Java &amp; XML)</li>
+              <li>Visual Basic (VB6 / VB.NET)</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+          </article>
+
+          <article class="skill-card accent-gold spotlight-card">
+            <div class="skill-icon">DB</div>
+            <h3>Database &amp; Cloud Backend</h3>
+            <p>Relational modeling, transactions, indexing, and real-time cloud data stores.</p>
+            <ul class="tag-list">
+              <li>MySQL</li>
+              <li>PostgreSQL</li>
+              <li>Microsoft SQL Server</li>
+              <li>Oracle Database</li>
+              <li>Firebase Auth &amp; Firestore</li>
+              <li>Schema Normalization</li>
+            </ul>
+          </article>
+
+          <article class="skill-card accent-maroon spotlight-card">
+            <div class="skill-icon">NET</div>
+            <h3>Networking &amp; SysAdmin</h3>
+            <p>Routing, switching, OS administration, and defensive security fundamentals.</p>
+            <ul class="tag-list">
+              <li>Cisco IOS &amp; Packet Tracer</li>
+              <li>Network Security</li>
+              <li>Linux Administration</li>
+              <li>Windows Server &amp; Client</li>
+              <li>AutoCAD Technical Drawing</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Page -->
+    <section class="section page-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Portfolio</span>
+          <h2>Academic &amp; <span class="accent-highlight">Software Projects</span></h2>
+          <p class="section-desc">Filter projects by domain to inspect architecture, technologies, and deliverables.</p>
+          <div class="header-underline"></div>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="projects-toolbar">
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="web">Web &amp; Full-Stack</button>
+            <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+            <button class="filter-btn" data-filter="database">Database &amp; Desktop</button>
+            <button class="filter-btn" data-filter="networking">Networking &amp; Systems</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: STUDYROOM -->
+          <article class="project-card spotlight-card" data-category="mobile">
+            <div class="project-banner banner-purple">
+              <span class="project-tag">Android Mobile Application</span>
+              <h3>STUDYROOM</h3>
+            </div>
+            <div class="project-body">
+              <p>
+                Academic collaboration Android platform enabling students to create invite-code study rooms, hold real-time group discussions, share study resources, and post notice board announcements.
+              </p>
+              <div class="project-tech">
+                <span>Java</span>
+                <span>XML</span>
+                <span>Android Studio</span>
+                <span>Firebase Auth</span>
+                <span>Cloud Firestore</span>
+                <span>FCM</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+                <button class="link-btn" data-project="studyroom">Architecture Notes</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: CBC HUB -->
+          <article class="project-card spotlight-card" data-category="web">
+            <div class="project-banner banner-gold">
+              <span class="project-tag">EdTech Web Platform</span>
+              <h3>CBC HUB</h3>
+            </div>
+            <div class="project-body">
+              <p>
+                Web-based Competency-Based Curriculum school management platform featuring dedicated role-based dashboards for System Administrators, Heads of Institution, Teachers, Learners, and external Assessors.
+              </p>
+              <div class="project-tech">
+                <span>HTML5/CSS3</span>
+                <span>JavaScript</span>
+                <span>PHP (PDO)</span>
+                <span>MySQL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+                <button class="link-btn" data-project="cbchub">Architecture Notes</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: MasenoStay -->
+          <article class="project-card spotlight-card" data-category="web">
+            <div class="project-banner banner-blue">
+              <span class="project-tag">Full-Stack Web Platform</span>
+              <h3>MasenoStay</h3>
+            </div>
+            <div class="project-body">
+              <p>
+                Centralized student accommodation listing and booking platform with separate portals for Students, Landlords, and Administrators, supporting multi-photo room tours and real-time vacancy tracking.
+              </p>
+              <div class="project-tech">
+                <span>HTML5/CSS3</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+                <button class="link-btn" data-project="masenostay">Architecture Notes</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Inventory & Billing System -->
+          <article class="project-card spotlight-card" data-category="database">
+            <div class="project-banner banner-orange">
+              <span class="project-tag">Enterprise DBMS &amp; Desktop</span>
+              <h3>Relational Inventory &amp; Billing System</h3>
+            </div>
+            <div class="project-body">
+              <p>
+                Normalized relational database schema and Visual Basic desktop front-end supporting ACID-compliant stock updates, role permissions, and automated reporting queries.
+              </p>
+              <div class="project-tech">
+                <span>VB.NET</span>
+                <span>SQL Server</span>
+                <span>MySQL</span>
+                <span>Stored Procedures</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+                <button class="link-btn" data-project="dbms">Architecture Notes</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Multi-Campus VLAN & OSPF -->
+          <article class="project-card spotlight-card" data-category="networking">
+            <div class="project-banner banner-maroon">
+              <span class="project-tag">Network Infrastructure</span>
+              <h3>Multi-Campus VLAN &amp; OSPF Topology</h3>
+            </div>
+            <div class="project-body">
+              <p>
+                Simulated enterprise campus network featuring segmented departmental VLANs, inter-VLAN routing, ACL traffic filtering, DHCP relay, and redundant OSPF links.
+              </p>
+              <div class="project-tech">
+                <span>Cisco IOS</span>
+                <span>Packet Tracer</span>
+                <span>VLAN / OSPF</span>
+                <span>ACLs</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Lab Files ↗</a>
+                <button class="link-btn" data-project="network">Architecture Notes</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Personal Brand & Interactive Portfolio -->
+          <article class="project-card spotlight-card" data-category="web">
+            <div class="project-banner banner-teal">
+              <span class="project-tag">UI/UX &amp; Frontend</span>
+              <h3>Personal Brand &amp; Interactive Portfolio</h3>
+            </div>
+            <div class="project-body">
+              <p>
+                Responsive developer portfolio engineered with zero external frameworks, featuring custom GS monogram branding, standalone multi-page view routing, project filtering, and dark/light themes.
+              </p>
+              <div class="project-tech">
+                <span>Semantic HTML</span>
+                <span>CSS Grid/Flex</span>
+                <span>Vanilla JS</span>
+                <span>GitHub Pages</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+                <button class="link-btn" data-project="portfolio">Architecture Notes</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Milestones Page -->
+    <section class="section page-section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Academic Roadmap</span>
+          <h2>Education &amp; <span class="accent-highlight">Technical Milestones</span></h2>
+          <div class="header-underline"></div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot dot-blue"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">2026 — Present</span>
+              <h3>BSc in Information Technology</h3>
+              <p class="timeline-org">School of Computing and Informatics</p>
+              <p>
+                Core focus on Software Engineering, Relational Database Management Systems (MySQL, PostgreSQL, Oracle, SQL Server), Mobile Application Development, Computer Networks, and Operating Systems.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot dot-gold"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">Early 2028 (Target)</span>
+              <h3>Coursework Completion &amp; Capstone Project</h3>
+              <p class="timeline-org">Final Year Systems Implementation</p>
+              <p>
+                Completing all taught computing modules and delivering a full-scale, database-driven software engineering capstone project.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot dot-maroon"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">November 2028 (Target)</span>
+              <h3>BSc IT Graduation</h3>
+              <p class="timeline-org">Conferment of Bachelor of Science in Information Technology</p>
+              <p>
+                Transitioning into full-time software development, database administration, and network systems engineering roles.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Page -->
+    <section class="section page-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Connect</span>
+          <h2>Let's Build Something <span class="accent-highlight">Great Together</span></h2>
+          <p class="section-desc">Open to software development internships, database projects, freelance web &amp; mobile builds, and technical collaborations.</p>
+          <div class="header-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="contact-tile">
+              <span class="ct-label">GitHub</span>
+              <div class="ct-row">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com/georgesuter ↗</a>
+              </div>
+            </div>
+            <div class="contact-tile">
+              <span class="ct-label">Academic Institution</span>
+              <div class="ct-row">
+                <span>School of Computing &amp; Informatics • BSc IT</span>
+              </div>
+            </div>
+            <div class="contact-tile">
+              <span class="ct-label">Focus Areas</span>
+              <div class="ct-row">
+                <span>Web &amp; Android Dev • DBMS • Network Administration</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="jane@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or inquiry..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <span class="eyebrow" id="modalCategory">Architecture Overview</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p id="modalDescription"></p>
+      <div class="modal-arch-box" id="modalArchFlow"></div>
+      <ul class="modal-points" id="modalPoints"></ul>
+    </div>
+  </div>
+
+  <!-- Footer (Only Back to Top Arrow) -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> GeoTech. All rights reserved.</p>
+      <button type="button" class="back-top-btn" id="backToTopBtn" aria-label="Back to top">
+        Back to top ↑
+      </button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
